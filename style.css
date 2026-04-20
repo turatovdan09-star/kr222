@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+#color-buttons button,
+#toggle-area button {
+    padding: 8px 14px;
+    border: 1px solid #333;
+    background: #f0f0f0;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#toggle-area {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#color-block {
+    width: 100px;
+    height: 100px;
+    background: lightgray;
+}
+
+#counter-area {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#user-search {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+#user-search input {
+    padding: 8px;
+    border: 1px solid #333;
+}
+
+#user-search button {
+    padding: 8px 14px;
+    border: 1px solid #333
+}
+
+#userCard {
+    margin-top: 20px;
+}
+
+#message {
+    margin-top: 10px;
+    color: red;
+}
